@@ -1,0 +1,14 @@
+numpy
+scipy
+scikit-learn
+matplotlib
+tqdm
+pandas
+joblib
+colorlog
+
+gudhi
+giotto-ph
+
+torch
+torchvision
